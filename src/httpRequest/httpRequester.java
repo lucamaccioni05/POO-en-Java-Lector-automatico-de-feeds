@@ -2,6 +2,10 @@ package httpRequest;
 import parser.SubscriptionParser;
 import subscription.Subscription;
 import  subscription.SingleSubscription;
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.URL;
 
 
 /* Esta clase se encarga de realizar efectivamente el pedido de feed al servidor de noticias
@@ -43,7 +47,7 @@ public class httpRequester {
             e.printStackTrace();
             return null;
 		}
-		return feedRssX ml; 
+		return feedRssXml; 
 
 	}
 
