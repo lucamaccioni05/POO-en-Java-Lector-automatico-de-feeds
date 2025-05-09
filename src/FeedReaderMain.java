@@ -1,3 +1,8 @@
+import parser.*; 
+import feed.*;
+import subscription.*;
+import httpRequest.*;
+
 
 public class FeedReaderMain {
 
@@ -16,6 +21,29 @@ public class FeedReaderMain {
 			Llamar al constructor de Feed
 			LLamar al prettyPrint del Feed para ver los articulos del feed en forma legible y amigable para el usuario
 			*/
+			String filepath = "config/subscriptions.json";
+			SubscriptionParser parserSub;
+			Subscription subscription = parserSub.parser(filePath);
+			for(int i = 0; i < subscription.length(); i++){
+				SingleSubscription singlesub = subscription.getSingleSubscription(i);
+				String url = singlesub.getUrl();
+				if(singlesub.getUrlType() == "rss"){
+					HttpRequester httpreq;
+					String feedrssxml = httpreq.getFeedRss(url);
+					RssParser parserRss;
+					Feed feed = parserRss.rssparser(feedrssxml);
+					feed.prettyPrint();
+				}
+				else if (singlesub.getUrlType() == "reddit") {
+					System.out.println("Todavia no implementado jejox"); 
+				}
+
+
+
+
+			}
+
+
 			
 		} else if (args.length == 1){
 			
