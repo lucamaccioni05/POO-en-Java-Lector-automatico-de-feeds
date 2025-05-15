@@ -1,11 +1,9 @@
 	package main;
 	//import java.util.List;
-	import parser.feedFeed
-	feed.*;httpRequestHttpRequester
-	import subscriparserRssParser
-	import httpReqparserSubscriptionParser
-import subscription.SingleSubscription;
-import subscription.Subscription;
+	import parser.*; 
+	import feed.*;
+	import subscription.*;
+	import httpRequest.*;
 
 
 	public class FeedReaderMain {
@@ -83,7 +81,7 @@ import subscription.Subscription;
 
 				}catch(Exception e) {
 						System.out.println("Error al parsear la suscripción:");
-						e.printStackTrace(); 
+						e.printStackTrace(); // 👈 MOSTRÁ el error
 						return;
 					}
 
