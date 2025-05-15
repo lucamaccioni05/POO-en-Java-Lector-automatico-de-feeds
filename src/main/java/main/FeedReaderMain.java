@@ -13,7 +13,7 @@
 		}
 		
 		public static void main(String[] args) {
-			System.out.println("************* FeedReader version 1.0 ********LA PUTA DE TU VIEJA TROLA *****");
+			System.out.println("************* FeedReader version 1.0 *************");
 			if (args.length == 0) {
 
 				/*
@@ -23,7 +23,7 @@
 				Llamar al constructor de Feed
 				LLamar al prettyPrint del Feed para ver los articulos del feed en forma legible y amigable para el usuario
 				*/
-				System.out.println("ENTRE ACA PUTasoxd");
+				System.out.println("ENTRE ACA ");
 				
 				try{
 					
@@ -71,7 +71,7 @@
 							System.out.println("Todavia no implementado jejox"); 
 						}
 						else {
-							System.out.println("pute");
+							System.out.println("eeee");
 						}
 
 
