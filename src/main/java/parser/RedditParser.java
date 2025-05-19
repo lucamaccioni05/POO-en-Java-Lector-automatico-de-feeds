@@ -7,5 +7,11 @@ package parser;
  * */
 
 public class RedditParser extends GeneralParser {
+    @Override
+    public String parser(String text) {
+        return null;
+
+    }
+
 
 }

@@ -59,7 +59,7 @@ public class RssParser extends GeneralParser {
             String feedRssXml = Files.readString(filepath.toPath()); 
             Feed rss = new Feed(null);
             RssParser parsero = new RssParser(); 
-            rss = parsero.rssparser(feedRssXml);
+            rss = parsero.parser(feedRssXml);
             rss.prettyPrint();
         
         } catch (IOException e) {
