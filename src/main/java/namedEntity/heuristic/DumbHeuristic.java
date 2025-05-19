@@ -16,6 +16,30 @@ public class DumbHeuristic extends Heuristic{
 			"USA", "Country",
 			"Russia", "Country"
 			);
+
+	private static Map<String, String> personsFirstName = Map.of(
+		"Messi", "Lionel",
+		"Musk", "  Elon",
+		"Biden", "Joe",
+		"Trump", "Donald"
+	);
+	private static Map<String, String> personsTitle = Map.of(
+		"Messi", "Football Player",
+		"Musk", "Business Man",
+		"Biden", " Former President",
+		"Trump", "President"
+	);
+
+	
+
+	public String getPersonsFirstName(String entity){
+		return personsFirstName.get(entity);
+	}
+
+	public String getPersonsTitle(String entity){
+		return personsTitle.get(entity);
+	}
+
 	
 	
 	
