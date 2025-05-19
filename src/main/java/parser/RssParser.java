@@ -17,9 +17,9 @@ import org.xml.sax.InputSource;
 /* Esta clase implementa el parser de feed de tipo rss (xml)
  * https://www.tutorialspoint.com/java_xml/java_dom_parse_document.htm 
  * */
-
 public class RssParser extends GeneralParser {
-    public Feed rssparser(String feedRssXml) {
+    @Override
+    public Feed parser(String feedRssXml) {
         Feed myfeed = new Feed(null);
         try{
 
@@ -33,11 +33,9 @@ public class RssParser extends GeneralParser {
 
             for (int i = 0; i < items.getLength() ; i++) {
                 Element item = (Element) items.item(i);
-                
-                
 
                 String title = item.getElementsByTagName("title").item(0).getTextContent();
-	            String text = item.getElementsByTagName("description").item(0).getTextContent();
+	        String text = item.getElementsByTagName("description").item(0).getTextContent();
                 String link = item.getElementsByTagName("link").item(0).getTextContent();
                 String publiDate = item.getElementsByTagName("pubDate").item(0).getTextContent();
                 SimpleDateFormat formatter = new SimpleDateFormat("EEE, dd MMM yyyy HH:mm:ss Z", java.util.Locale.ENGLISH);
@@ -48,15 +46,11 @@ public class RssParser extends GeneralParser {
                 Article article = new Article(title, text, publicationDate, link); 
                 myfeed.addArticle(article);
             }
-            
         }
         catch (Exception e) {
             System.err.println("Error parsing RSS: " + e.getMessage());
         }
-
         return myfeed;
-
-
     }
     
     public static void main (File filepath) {
@@ -70,11 +64,6 @@ public class RssParser extends GeneralParser {
         
         } catch (IOException e) {
             System.err.println("Error leyendo fileoath" + e.getMessage());
-
         }
-
-
     } 
-
-
 }
