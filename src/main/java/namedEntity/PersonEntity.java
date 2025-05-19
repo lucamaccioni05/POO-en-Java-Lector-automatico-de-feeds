@@ -24,6 +24,11 @@ public class PersonEntity  extends NamedEntity {
         updateTimesMentioned(this.name);
         
 	}
+	public void printTimesMentioned(){
+		for (String j: this.timesMentioned.keySet()){
+            System.out.println("person: " + j + "aparciciones: " + this.timesMentioned.get(j));
+        }
+	}
 
 	public String getPersonName() {
 		return this.namePerson;

@@ -77,6 +77,7 @@
 					SubscriptionParser parserSub = new SubscriptionParser();
 					Subscription subscription = parserSub.parser(filepath);
 					int size = subscription.getSubscrptionsSize();
+                    PersonEntity person=null;
 					
 					for(int i = 0; i < size; i++){
 						SingleSubscription singlesub = subscription.getSingleSubscription(i);
@@ -101,17 +102,12 @@
 										NamedEntity ne = article.getNeFromList(f);
 										String category = ne.getCategory();
 										if ("Person".equals(category)){
-											
-											PersonEntity person = new PersonEntity(ne.getName(), ne.getCategory(),ne.getFrequency(), "Lionel", "Messi", "FootballPlayer" );
-											person.prettyPrint();
-
+											person = new PersonEntity(ne.getName(), ne.getCategory(),ne.getFrequency(), "Lionel", "Messi", "FootballPlayer" );
 										}
-										
-										
 									}
-
 								}
 							}
+                            if (person!=null)person.printTimesMentioned();
 						}
 
 					}

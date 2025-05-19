@@ -18,7 +18,6 @@ public class HttpRequester {
 		String feedRssXml = null;
 		try{
 			String urlWithParam = String.format(urlFeed, parameter);
-			System.out.println("esta bien : ? : " + urlWithParam);
 			URL url = new URL(urlWithParam);
 			HttpURLConnection con = (HttpURLConnection) url.openConnection();
 			con.setRequestMethod("GET");
