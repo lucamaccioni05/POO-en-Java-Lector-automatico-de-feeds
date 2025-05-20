@@ -77,7 +77,7 @@ public abstract class Heuristic {
         return countryLanguage.get(entity);
     }
     public String getCategory(String entity){
-	return categoryMap.get(entity);
+	    return keyWords.get(entity);
     }
 	
 	
