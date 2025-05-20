@@ -84,7 +84,7 @@ public class PersonEntity  extends NamedEntity {
 	}
 	@Override
     public void prettyPrint(){
-		System.out.println(this.getName() + " " + this.getTimesMentioned()+ " " + this.getCategory() + " " + this.getlastName() + "" + this.getTitle());
+		System.out.println(this.getName() + " " + this.getFrequency()+ " " + this.getCategory() + " " + this.getlastName() + "  " +this.getPersonName() +" " + this.getTitle());
 	}
 
     

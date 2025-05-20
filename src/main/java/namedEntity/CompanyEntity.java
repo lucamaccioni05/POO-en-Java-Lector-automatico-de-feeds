@@ -2,9 +2,9 @@ package namedEntity;
 
 public class CompanyEntity extends NamedEntity{
     String companyName;
-    int members;
+    String members;
     String kindCompany;
-    public CompanyEntity(String name, String category, int frequency, String companyName, String kindCompany, int members) {
+    public CompanyEntity(String name, String category, int frequency, String companyName, String kindCompany, String members) {
         super(name, category, frequency);
         this.companyName = companyName;
         this.kindCompany = kindCompany;
@@ -18,11 +18,11 @@ public class CompanyEntity extends NamedEntity{
         this.companyName = companyName;
     }
 
-    public int getMembers() {
+    public String getMembers() {
         return this.members;
     }
 
-    public void setMembers(int members) {
+    public void setMembers(String members) {
         this.members = members;
     }
 

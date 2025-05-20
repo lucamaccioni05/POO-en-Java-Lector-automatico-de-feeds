@@ -1,4 +1,6 @@
 package namedEntity;
+import java.util.Map;
+import java.util.HashMap;
 
 
 /*Esta clase modela la nocion de entidad nombrada*/
@@ -7,13 +9,30 @@ public class NamedEntity {
 	String name;
 	String category; 
 	int frequency;
-	
+	public static Map<String, Integer> timesMentioned = new HashMap<>();
+
+
 	public NamedEntity(String name, String category, int frequency) {
 		super();
 		this.name = name;
 		this.category = category;
 		this.frequency = frequency;
+		updateTimesMentioned(this.name);
 	}
+
+	public void printTimesMentioned(){
+		for (String j: this.timesMentioned.keySet()){
+            System.out.println("person: " + j + "aparciciones: " + this.timesMentioned.get(j));
+        }
+	}
+	
+	public void updateTimesMentioned(String name) {
+        timesMentioned.put(name, timesMentioned.getOrDefault(name, 0) + 1);
+    }
+
+    public int getTimesMentioned(){
+        return timesMentioned.get(this.name);
+    }
 
 	public String getName() {
 		return this.name;

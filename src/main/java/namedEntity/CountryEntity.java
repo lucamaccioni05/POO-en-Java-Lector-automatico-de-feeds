@@ -1,20 +1,20 @@
 package namedEntity;
 
 public class CountryEntity extends NamedEntity {
-    private int population;
+    private String population;
     private String language;
 
-    public CountryEntity(String name, String category, int frequency, int population, String language) {
+    public CountryEntity(String name, String category, int frequency, String population, String language) {
         super(name, category, frequency);
         this.population = population;
         this.language = language;
     }
 
-    public int getPopulation() {
+    public String getPopulation() {
         return this.population;
     }
 
-    public void setPopulation(int population) {
+    public void setPopulation(String population) {
         this.population = population;
     }
 
