@@ -2,7 +2,7 @@
 ## Programación Orientada a Objetos
 ### Integrantes: Luca Maccioni, Valentino Rimada y Angelo Zoppetti
 
-#### _Aqui se ecnuentran las instrucciones para compilar el respositorio_: 
+#### _Aqui se encuentran las instrucciones para compilar el respositorio con todas sus dependencias_: 
 
 1. Deben tener instalado Maven Apache. Para instalarlo correr el siguiente comando: 
     - Para MacOS: 
@@ -21,6 +21,7 @@
     ```    
     
 3. Luego debemos crear el archivo .jar ejecutable y para eso corremos el siguiente comando:
+    
     ```bash
     mvn clean package
     ```
