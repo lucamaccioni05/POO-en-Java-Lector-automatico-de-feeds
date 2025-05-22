@@ -68,13 +68,14 @@ public class FeedReaderMain {
 				LLamar al prettyPrint de la tabla de entidades nombradas del feed.
              */
             try {
+                System.out.println("NAMED ENTITIES FOUND:");
                 String filepath = "config/subscriptions.json";
                 SubscriptionParser parserSub = new SubscriptionParser();
                 Subscription subscription = parserSub.parser(filepath);
                 int size = subscription.getSubscrptionsSize();
                 NamedEntity ne = null;
-                DumbHeuristic qh = new DumbHeuristic();
-
+                //DumbHeuristic qh = new DumbHeuristic();
+                QuickHeuristic qh = new QuickHeuristic();
                 for (int i = 0; i < size; i++) {
                     SingleSubscription singlesub = subscription.getSingleSubscription(i);
                     String url = singlesub.getUrl();
@@ -131,15 +132,3 @@ public class FeedReaderMain {
 
 }
 
-/*if ("Person".equals(category)){
-    person = new PersonEntity(ne.getName(), ne.getCategory(),ne.getFrequency(),qh.getPersonsFirstName(ne.getName()),ne.getName() ,qh.getPersonsTitle(ne.getName()));
-    person.prettyPrint();
-}
-else if ("Company".equals(ne.getCategory())){
-    CompanyEntity company = new CompanyEntity(ne.getName(), ne.getCategory(), ne.getFrequency(), ne.getName(), qh.getCompanyMembers(ne.getName()), qh.getCompanyKind(ne.getName()));
-    company.prettyPrint();
-    }
-else if ("Country".equals(ne.getCategory())){
-    CountryEntity country = new CountryEntity(ne.getName(), ne.getCategory(), ne.getFrequency(), qh.getCountryPopulation(ne.getName()) , qh.getCountryLanguage(ne.getName()));
-    country.prettyPrint();
-     								  	 }*/

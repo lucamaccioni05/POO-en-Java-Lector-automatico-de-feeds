@@ -35,7 +35,7 @@ public class RssParser extends GeneralParser {
                 Element item = (Element) items.item(i);
 
                 String title = item.getElementsByTagName("title").item(0).getTextContent();
-	        String text = item.getElementsByTagName("description").item(0).getTextContent();
+	            String text = item.getElementsByTagName("description").item(0).getTextContent();
                 String link = item.getElementsByTagName("link").item(0).getTextContent();
                 String publiDate = item.getElementsByTagName("pubDate").item(0).getTextContent();
                 SimpleDateFormat formatter = new SimpleDateFormat("EEE, dd MMM yyyy HH:mm:ss Z", java.util.Locale.ENGLISH);

@@ -21,8 +21,8 @@ public class NamedEntity {
 	}
 
 	public void printTimesMentioned(){
-		for (String j: this.timesMentioned.keySet()){
-            System.out.println("person: " + j + "aparciciones: " + this.timesMentioned.get(j));
+		for (String j: timesMentioned.keySet()){
+            System.out.println("person: " + j + "aparciciones: " + timesMentioned.get(j));
         }
 	}
 	
